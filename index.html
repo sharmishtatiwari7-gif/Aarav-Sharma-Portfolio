@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarav Sharma | Portfolio</title>
+    <style>
+        /* Base Setup */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #222;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo { font-weight: bold; font-size: 18px; }
+        nav .links a {
+            color: #bbb;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 80px 10%;
+            background-color: #fff;
+            flex-wrap: wrap-reverse;
+        }
+
+        .hero-text { max-width: 500px; }
+        .hero-text h1 { font-size: 40px; margin: 0; }
+        .hero-text span { color: #00bcd4; } /* Cyan color */
+        
+        .hero-img img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%; /* Makes the image a circle */
+            object-fit: cover;
+            box-shadow: 10px 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .btn-cyan {
+            background-color: #00bcd4;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        /* Education & Projects Titles */
+        section { padding: 50px 10%; text-align: center; }
+        h2 { font-size: 30px; margin-bottom: 40px; }
+
+        /* Education Cards */
+        .edu-card {
+            background: white;
+            padding: 20px;
+            margin: 10px auto;
+            max-width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        /* Project Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .project-card img { width: 100%; height: 180px; object-fit: cover; }
+        .project-card-content { padding: 15px; }
+        .project-card h3 { margin: 0; font-size: 18px; }
+        .project-card p { font-size: 14px; color: #666; margin-top: 5px; }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: #888;
+            padding: 25px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Aarav.dev</div>
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Education</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h1>Hello, I'm <span>Aarav Sharma</span></h1>
+            <p>A passionate Computer Science student exploring Web Development, AI, and modern technologies.</p>
+            <button class="btn-cyan">Explore Work</button>
+        </div>
+        <div class="hero-img">
+            <img src="profile.jpg" alt="Aarav Sharma">
+        </div>
+    </header>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="edu-card">
+            <strong>Bachelor of Computer Science</strong><br>
+            XYZ University (2023 - 2026)
+        </div>
+        <div class="edu-card">
+            <strong>Senior Secondary</strong><br>
+            ABC School (2020 - 2022)
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="food-web.jpg" alt="Food Website">
+                <div class="project-card-content">
+                    <h3>Food Website</h3>
+                    <p>Modern UI for food delivery platform.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="car-booking.jpg" alt="Car Booking">
+                <div class="project-card-content">
+                    <h3>Car Booking</h3>
+                    <p>Clean and responsive booking interface.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="portfolio-web.jpg" alt="Portfolio Website">
+                <div class="project-card-content">
+                    <h3>Portfolio Website</h3>
+                    <p>Personal branding website.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Aarav Sharma | Contact: aarav@email.com
+    </footer>
+
+</body>
+</html>
